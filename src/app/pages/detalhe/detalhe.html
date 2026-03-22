@@ -1,0 +1,13 @@
+<div *ngIf="produto" style="text-align: center; margin-top: 30px;">
+  <h2>{{ produto.nome }}</h2>
+
+  <p><strong>ID:</strong> {{ produto.id }}</p>
+
+  <p style="max-width: 500px; margin: auto;">
+    {{ produto.descricao }}
+  </p>
+
+  <br>
+
+  <a routerLink="/produtos">⬅ Voltar</a>
+</div>

@@ -1,0 +1,21 @@
+<h2>Lista de Produtos</h2>
+
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Nome</th>
+  </tr>
+
+  <tr *ngFor="let produto of produtos">
+    <td>
+      <a [routerLink]="['/produto', produto.id]">
+        {{ produto.id }}
+      </a>
+    </td>
+    <td>
+      <a [routerLink]="['/produto', produto.id]">
+        {{ produto.nome }}
+      </a>
+    </td>
+  </tr>
+</table>
